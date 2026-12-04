@@ -153,6 +153,7 @@ A collection of my LeetCode solutions organized by topic for DSA and interview p
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [1382-balance-a-binary-search-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/1382-balance-a-binary-search-tree) |
 ## Counting
 |  |
 | ------- |
@@ -335,6 +336,7 @@ A collection of my LeetCode solutions organized by topic for DSA and interview p
 | [0543-diameter-of-binary-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/1382-balance-a-binary-search-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -383,6 +385,7 @@ A collection of my LeetCode solutions organized by topic for DSA and interview p
 | [0435-non-overlapping-intervals](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0860-lemonade-change) |
+| [1382-balance-a-binary-search-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Backtracking
 |  |
@@ -479,6 +482,7 @@ A collection of my LeetCode solutions organized by topic for DSA and interview p
 | [0543-diameter-of-binary-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/1382-balance-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -516,6 +520,7 @@ A collection of my LeetCode solutions organized by topic for DSA and interview p
 | [0543-diameter-of-binary-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/1382-balance-a-binary-search-tree) |
 ## Manacher
 |  |
 | ------- |
@@ -563,4 +568,5 @@ A collection of my LeetCode solutions organized by topic for DSA and interview p
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1382-balance-a-binary-search-tree](https://github.com/Avninder-kaur/LeetCode_solutions/tree/master/1382-balance-a-binary-search-tree) |
 <!---LeetCode Topics End-->
